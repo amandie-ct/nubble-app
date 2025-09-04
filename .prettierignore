@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+android/app/build/
+ios/build/
+ios/Pods/
+
+# Generated files
+ios/build/generated/
+
+# Logs
+*.log
+
+# Package manager files
+package-lock.json
+yarn.lock
+
+# Metro
+.metro-health-check*
+
+# Gradle
+android/gradle/
+android/.gradle/
+
+# CocoaPods
+ios/Podfile.lock
+
+# Xcode
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# Temporary files
+*.tmp
+*.temp
